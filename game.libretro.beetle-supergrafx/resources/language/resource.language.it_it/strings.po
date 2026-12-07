@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-supergrafx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2025-10-22 14:29+0000\n"
+"PO-Revision-Date: 2026-12-07 11:06+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-supergrafx/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13.3\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "NEC - PC Engine SuperGrafx (Beetle SuperGrafx)"
@@ -27,35 +27,35 @@ msgstr "Beetle SuperGrafx è un emulatore di PC Engine. È stato convertito da M
 
 msgctxt "#30001"
 msgid "Color Palette"
-msgstr "Tavolozza Colore"
+msgstr "Tavolozza colori"
 
 msgctxt "#30002"
 msgid "Aspect Ratio"
-msgstr "Rapporto Dimensioni"
+msgstr "Proporzioni"
 
 msgctxt "#30003"
 msgid "Horizontal Overscan (352 Width Mode Only)"
-msgstr "Overscan Orizzontale (Solo Modalità Larghezza 352)"
+msgstr "Overscan orizzontale (solo modalità larghezza 352)"
 
 msgctxt "#30004"
 msgid "Initial Scanline"
-msgstr "Scanline Iniziale"
+msgstr "Scanline iniziale"
 
 msgctxt "#30005"
 msgid "Last Scanline"
-msgstr "Ultima Scanline"
+msgstr "Ultima scanline"
 
 msgctxt "#30006"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilità Del Mouse"
+msgstr "Sensibilità del mouse"
 
 msgctxt "#30007"
 msgid "Allow Opposing Directions"
-msgstr "Permetti Direzioni Opposte"
+msgstr "Consenti direzioni opposte"
 
 msgctxt "#30008"
 msgid "Disable Soft Reset (RUN+SELECT)"
-msgstr "Disabilita Soft Reset (RUN+SELECT)"
+msgstr "Disabilita reimpostazione software (RUN+SELECT)"
 
 msgctxt "#30009"
 msgid "Multitap 5-port Controller"
@@ -63,67 +63,67 @@ msgstr "Controller multitap a 5 porte"
 
 msgctxt "#30010"
 msgid "P1 Default Joypad Type"
-msgstr "Tipo di joypad P1 predefinito"
+msgstr "Tipo di joypad predefinito P1"
 
 msgctxt "#30011"
 msgid "P2 Default Joypad Type"
-msgstr "Tipo Joypad Predefinito P2"
+msgstr "Tipo di joypad predefinito P2"
 
 msgctxt "#30012"
 msgid "P3 Default Joypad Type"
-msgstr "Tipo Joypad Predefinito P3"
+msgstr "Tipo di joypad predefinito P3"
 
 msgctxt "#30013"
 msgid "P4 Default Joypad Type"
-msgstr "Tipo Joypad Predefinito P4"
+msgstr "Tipo di joypad predefinito P4"
 
 msgctxt "#30014"
 msgid "P5 Default Joypad Type"
-msgstr "Tipo Joypad Predefinito P5"
+msgstr "Tipo di joypad predefinito P5"
 
 msgctxt "#30015"
 msgid "Turbo Hotkey Mode"
-msgstr "Modalità Scorciatoia Turbo"
+msgstr "Modalità tasti rapidi turbo"
 
 msgctxt "#30016"
 msgid "Alternate Turbo Hotkey"
-msgstr "Scorciatoia Turbo Alternativa"
+msgstr "Tasto rapido turbo alternativo"
 
 msgctxt "#30017"
 msgid "Turbo Delay"
-msgstr "Ritardo Turbo"
+msgstr "Ritardo turbo"
 
 msgctxt "#30018"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Cache Immagine Cd (Riavvio Richiesto)"
+msgstr "Cache immagine CD (riavvio richiesto)"
 
 msgctxt "#30019"
 msgid "CD BIOS (Restart Required)"
-msgstr "BIOS CD (Riavvio Richiesto)"
+msgstr "BIOS CD (riavvio richiesto)"
 
 msgctxt "#30020"
 msgid "Detect Games Express CD (Restart Required)"
-msgstr "Rilevare Giochi Express Cd (Riavvio Richiesto)"
+msgstr "Rileva CD Games Express (riavvio richiesto)"
 
 msgctxt "#30025"
 msgid "Force SuperGrafx Emulation (Restart Required)"
-msgstr "Forza L'Emulazione Di SuperGrafx (Riavvio Richiesto)"
+msgstr "Forza emulazione SuperGrafx (riavvio richiesto)"
 
 msgctxt "#30026"
 msgid "No Sprite Limit"
-msgstr "Nessun Limite Sprite"
+msgstr "Nessun limite di sprite"
 
 msgctxt "#30027"
 msgid "CPU Overclock Multiplier (Restart Required)"
-msgstr "Moltiplicatore Overclock Della CPU (Riavvio Richiesto)"
+msgstr "Moltiplicatore overclock della CPU (riavvio richiesto)"
 
 msgctxt "#30028"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30029"
 msgid "Configure display cropping, frame skipping and other image output parameters."
-msgstr "Configurare il ritaglio dello schermo, il salto dei fotogrammi e altri parametri di output dell'immagine."
+msgstr "Configura ritaglio dello schermo, salto fotogrammi e altri parametri di output dell'immagine."
 
 msgctxt "#30030"
 msgid "Composite tries to recreate the original console output and can show more details in some games."
@@ -131,11 +131,11 @@ msgstr "Composito cerca di ricreare l'output originale della console e può most
 
 msgctxt "#30031"
 msgid "Choose the preferred content aspect ratio. When using games that constantly switch between 256 and 352 modes and using auto aspect, it's best to set the horizontal width to 342 to minimize resizing and extra black lines since this width is in ratio of 256 width mode (or something like that, just test with Asuka 100% which is one of the games that switch between these modes)."
-msgstr "Scegli il rapporto di aspetto del contenuto preferito. Quando si utilizzano giochi che cambiano costantemente tra le modalità 256 e 352 e utilizzando l'aspetto automatico, è meglio impostare la larghezza orizzontale a 342 per ridurre al minimo il ridimensionamento e le linee nere extra in quanto questa larghezza è in rapporto di 256 modalità di larghezza (o qualcosa di simile, basta provare con Asuka 100% che è uno dei giochi che cambiano tra queste modalità)."
+msgstr "Scegli le proporzioni preferite del contenuto. Con i giochi che passano di continuo tra le modalità 256 e 352 usando le proporzioni automatiche, conviene impostare la larghezza orizzontale a 342 per ridurre al minimo il ridimensionamento e le linee nere in più, poiché questa larghezza è proporzionale alla modalità a larghezza 256 (o qualcosa del genere: prova con Asuka 100%, uno dei giochi che passano tra queste modalità)."
 
 msgctxt "#30032"
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 msgctxt "#30033"
 msgid "Choose the maximum image width to be displayed. Lower values will crop the right side of the image (for 352 px width games)."
@@ -143,7 +143,7 @@ msgstr "Scegli la larghezza massima dell'immagine da visualizzare. Valori inferi
 
 msgctxt "#30034"
 msgid "352 (Default)"
-msgstr "352 (Predefinito)"
+msgstr "352 (predefinito)"
 
 msgctxt "#30035"
 msgid "First rendered scanline. Higher values will crop the top of the image."
@@ -151,7 +151,7 @@ msgstr "Prima scanline renderizzata. Valori più alti ritaglieranno la parte sup
 
 msgctxt "#30036"
 msgid "3 (Default)"
-msgstr "3 (Predefinito)"
+msgstr "3 (predefinito)"
 
 msgctxt "#30037"
 msgid "Last rendered scanline. Lower values will crop the bottom of the image."
@@ -163,11 +163,11 @@ msgstr "242 (predefinito)"
 
 msgctxt "#30039"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30040"
 msgid "Configure light gun, mouse and NegCon input."
-msgstr "Configura la pistola ottica, il mouse e l'ingresso Negcon."
+msgstr "Configura l'input di pistola ottica, mouse e NegCon."
 
 msgctxt "#30041"
 msgid "Higher values will make the mouse cursor move faster."
@@ -175,43 +175,43 @@ msgstr "Valori più alti renderanno il cursore del mouse più veloce."
 
 msgctxt "#30042"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere contemporaneamente sia le direzioni sinistra che destra (o su e giù). Ciò può causare problemi di movimento."
+msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
 
 msgctxt "#30043"
 msgid "When RUN and SELECT are pressed simultaneously, disable both buttons temporarily instead of resetting."
-msgstr "Quando RUN e SELECT vengono premuti contemporaneamente, disabilitare temporaneamente entrambi i pulsanti invece di reimpostare."
+msgstr "Quando RUN e SELECT vengono premuti contemporaneamente, disabilita temporaneamente entrambi i pulsanti invece di reimpostare."
 
 msgctxt "#30044"
 msgid "Enable up to 5-player multitap emulation. Disabling this is only needed in some cases (e.g. Cho Aniki)."
-msgstr "Abilita l'emulazione multitap fino a 5 giocatori. Disabilitarla è necessaria solo in alcuni casi (ad esempio Cho Aniki)."
+msgstr "Abilita l'emulazione multitap fino a 5 giocatori. Disabilitarla è necessario solo in alcuni casi (ad esempio Cho Aniki)."
 
 msgctxt "#30045"
 msgid "Choose if port 1 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Scegli se la porta 1 joypad deve essere 2 o 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo quando il core si avvia, se si desidera passare mentre il contenuto è in esecuzione, utilizzare il pulsante 'Commutatore di modalità'. NOTA: 6 pulsanti joypad possono avere comportamenti strani in giochi non compatibili."
+msgstr "Scegli se il joypad della porta 1 deve essere a 2 o a 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo all'avvio del core: per cambiare mentre il contenuto è in esecuzione, usa il pulsante 'Cambio modalità'. NOTA: il joypad a 6 pulsanti può avere comportamenti strani nei giochi non compatibili."
 
 msgctxt "#30046"
 msgid "Choose if port 2 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Scegli se la porta 2 joypad deve essere 2 o 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo quando il core si avvia, se si desidera passare mentre il contenuto è in esecuzione, utilizzare il pulsante 'Commutatore di modalità'. NOTA: 6 pulsanti joypad possono avere comportamenti strani in giochi non compatibili."
+msgstr "Scegli se il joypad della porta 2 deve essere a 2 o a 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo all'avvio del core: per cambiare mentre il contenuto è in esecuzione, usa il pulsante 'Cambio modalità'. NOTA: il joypad a 6 pulsanti può avere comportamenti strani nei giochi non compatibili."
 
 msgctxt "#30047"
 msgid "Choose if port 3 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Scegli se la porta 3 joypad dovrebbe essere 2 o 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo quando il core si avvia, se si desidera passare mentre il contenuto è in esecuzione, utilizzare il pulsante 'Commutatore di modalità'. NOTA: 6 pulsanti joypad possono avere comportamenti strani in giochi non compatibili."
+msgstr "Scegli se il joypad della porta 3 deve essere a 2 o a 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo all'avvio del core: per cambiare mentre il contenuto è in esecuzione, usa il pulsante 'Cambio modalità'. NOTA: il joypad a 6 pulsanti può avere comportamenti strani nei giochi non compatibili."
 
 msgctxt "#30048"
 msgid "Choose if port 4 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Scegli se la porta 4 joypad dovrebbe essere 2 o 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo quando il core si avvia, se si desidera passare mentre il contenuto è in esecuzione, utilizzare il pulsante 'Commutatore di modalità'. NOTA: 6 pulsanti joypad possono avere comportamenti strani in giochi non compatibili."
+msgstr "Scegli se il joypad della porta 4 deve essere a 2 o a 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo all'avvio del core: per cambiare mentre il contenuto è in esecuzione, usa il pulsante 'Cambio modalità'. NOTA: il joypad a 6 pulsanti può avere comportamenti strani nei giochi non compatibili."
 
 msgctxt "#30049"
 msgid "Choose if port 5 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Scegli se la porta 5 joypad dovrebbe essere 2 o 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo quando il core si avvia, se si desidera passare mentre il contenuto è in esecuzione, utilizzare il pulsante 'Commutatore di modalità'. NOTA: 6 pulsanti joypad possono avere comportamenti strani in giochi non compatibili."
+msgstr "Scegli se il joypad della porta 5 deve essere a 2 o a 6 pulsanti per impostazione predefinita. Questa opzione viene applicata solo all'avvio del core: per cambiare mentre il contenuto è in esecuzione, usa il pulsante 'Cambio modalità'. NOTA: il joypad a 6 pulsanti può avere comportamenti strani nei giochi non compatibili."
 
 msgctxt "#30050"
 msgid "Enable turbo buttons. Hotkeys (buttons III and IV) can behave as either toggle switches or dedicated (hold to use) turbo buttons."
-msgstr "Abilita i pulsanti turbo. I tasti di scelta rapida (pulsanti III e IV) possono comportarsi come interruttori o pulsanti turbo dedicati (tenere premuto per usare)."
+msgstr "Abilita i pulsanti turbo. I tasti rapidi (pulsanti III e IV) possono comportarsi come interruttori on/off o come pulsanti turbo dedicati (da tenere premuti)."
 
 msgctxt "#30051"
 msgid "Toggle"
-msgstr "Interrutore"
+msgstr "Attiva/disattiva"
 
 msgctxt "#30052"
 msgid "Dedicated"
@@ -219,27 +219,27 @@ msgstr "Dedicato"
 
 msgctxt "#30053"
 msgid "Assign RetroPad's L3/R3 buttons as turbo hotkeys instead of buttons III and IV. Works only in 'Toggle' mode and only as long as nothing is assigned to the L3/R3 buttons. You can avoid remapping buttons III and IV when switching to 6-button controller mode with this."
-msgstr "Assegnare i pulsanti RetroPad's L3/R3 come tasti di scelta rapida turbo invece dei pulsanti III e IV. Funziona solo in modalità 'Interruttore' e solo finché non viene assegnato nulla ai pulsanti L3/R3. È possibile evitare di remapping i pulsanti III e IV quando si passa alla modalità controller a 6 pulsanti con questo."
+msgstr "Assegna i pulsanti L3/R3 del RetroPad come tasti rapidi turbo al posto dei pulsanti III e IV. Funziona solo in modalità 'Attiva/disattiva' e finché nulla è assegnato ai pulsanti L3/R3. In questo modo si evita di rimappare i pulsanti III e IV quando si passa alla modalità controller a 6 pulsanti."
 
 msgctxt "#30054"
 msgid "Adjust the time between turbo fire (in frames)."
-msgstr "Regolare il tempo tra gli input del turbo (in fotogrammi)."
+msgstr "Regola l'intervallo del fuoco turbo (in fotogrammi)."
 
 msgctxt "#30055"
 msgid "Emulation Hacks"
-msgstr "Hack di Emulazione"
+msgstr "Hack di emulazione"
 
 msgctxt "#30056"
 msgid "Configure processor overclocking and emulation accuracy parameters affecting low-level performance and compatibility."
-msgstr "Configura i parametri di precisione di overclocking e emulazione del processore che influenzano prestazioni e compatibilità di basso livello."
+msgstr "Configura i parametri di overclock del processore e di accuratezza dell'emulazione che influiscono sulle prestazioni a basso livello e sulla compatibilità."
 
 msgctxt "#30057"
 msgid "This is helpful to run homebrew games or to isolate games that will not run in SuperGrafx mode (like Space Harrier). Save states are not compatible with each mode. It's better to leave this option off unless needed. Known SuperGrafx games (like Dai-Makaimura, Aldyns) will automatically switch to SuperGrafx regardless of this option."
-msgstr "Questo è utile per eseguire i giochi homebrew o per isolare i giochi che non verranno eseguiti in modalità SuperGrafx (come Space Harrier). Gli stati di salvataggio non sono compatibili con ogni modalità. È meglio abbandonare questa opzione a meno che non sia necessaria. I giochi SuperGrafx noti (come Dai-Makaimura, Aldyns) passeranno automaticamente a SuperGrafx indipendentemente da questa opzione."
+msgstr "È utile per eseguire gli homebrew o per isolare i giochi che non funzionano in modalità SuperGrafx (come Space Harrier). Gli stati di salvataggio non sono compatibili tra una modalità e l'altra. Conviene lasciare questa opzione disabilitata, a meno che non serva. I giochi SuperGrafx noti (come Dai-Makaimura e Aldyns) passano automaticamente alla modalità SuperGrafx indipendentemente da questa opzione."
 
 msgctxt "#30058"
 msgid "Remove 16-sprites-per-scanline hardware limit. WARNING: May cause graphics glitching on some games."
-msgstr "Rimuovere 16-sprites-per-scanline limite hardware. ATTENZIONE: Può causare problemi grafici su alcuni giochi."
+msgstr "Rimuove il limite hardware di 16 sprite per scanline. ATTENZIONE: può causare problemi grafici in alcuni giochi."
 
 msgctxt "#30059"
 msgid "Higher values can reduce slowdowns in games. WARNING: Can cause glitches and crashes."
@@ -247,7 +247,7 @@ msgstr "Valori più alti possono ridurre i rallentamenti dei giochi. ATTENZIONE:
 
 msgctxt "#30060"
 msgid "CD"
-msgstr ""
+msgstr "CD"
 
 msgctxt "#30061"
 msgid "Configure settings related to CD games."
@@ -255,7 +255,7 @@ msgstr "Configura le impostazioni relative ai giochi CD."
 
 msgctxt "#30062"
 msgid "Load the complete image into memory at startup. Can potentially decrease loading times at the cost of an increased startup time."
-msgstr "Carica l'immagine completa in memoria all'avvio. Può potenzialmente diminuire i tempi di caricamento al costo di un aumento del tempo di avvio."
+msgstr "Carica l'immagine completa in memoria all'avvio. Può ridurre i tempi di caricamento, a costo di un tempo di avvio maggiore."
 
 msgctxt "#30063"
 msgid "Most games can run on 'System Card 3'. 'Games Express' is needed for several unlicensed games."
@@ -271,415 +271,415 @@ msgstr "Valori più elevati consentono tempi di caricamento più rapidi, ma poss
 
 msgctxt "#30066"
 msgid "CD game only. Setting this volume control too high may cause sample clipping."
-msgstr "Solo gioco di CD. Impostare questo controllo del volume troppo alto può causare ritaglio di campione."
+msgstr "Solo per i giochi su CD. Impostare questo controllo del volume troppo alto può causare clipping dei campioni."
 
 msgctxt "#30067"
 msgid "6:5"
-msgstr ""
+msgstr "6:5"
 
 msgctxt "#30068"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30069"
 msgid "300"
-msgstr ""
+msgstr "300"
 
 msgctxt "#30070"
 msgid "302"
-msgstr ""
+msgstr "302"
 
 msgctxt "#30071"
 msgid "304"
-msgstr ""
+msgstr "304"
 
 msgctxt "#30072"
 msgid "306"
-msgstr ""
+msgstr "306"
 
 msgctxt "#30073"
 msgid "308"
-msgstr ""
+msgstr "308"
 
 msgctxt "#30074"
 msgid "310"
-msgstr ""
+msgstr "310"
 
 msgctxt "#30075"
 msgid "312"
-msgstr ""
+msgstr "312"
 
 msgctxt "#30076"
 msgid "314"
-msgstr ""
+msgstr "314"
 
 msgctxt "#30077"
 msgid "316"
-msgstr ""
+msgstr "316"
 
 msgctxt "#30078"
 msgid "318"
-msgstr ""
+msgstr "318"
 
 msgctxt "#30079"
 msgid "320"
-msgstr ""
+msgstr "320"
 
 msgctxt "#30080"
 msgid "322"
-msgstr ""
+msgstr "322"
 
 msgctxt "#30081"
 msgid "324"
-msgstr ""
+msgstr "324"
 
 msgctxt "#30082"
 msgid "326"
-msgstr ""
+msgstr "326"
 
 msgctxt "#30083"
 msgid "328"
-msgstr ""
+msgstr "328"
 
 msgctxt "#30084"
 msgid "330"
-msgstr ""
+msgstr "330"
 
 msgctxt "#30085"
 msgid "332"
-msgstr ""
+msgstr "332"
 
 msgctxt "#30086"
 msgid "334"
-msgstr ""
+msgstr "334"
 
 msgctxt "#30087"
 msgid "336"
-msgstr ""
+msgstr "336"
 
 msgctxt "#30088"
 msgid "338"
-msgstr ""
+msgstr "338"
 
 msgctxt "#30089"
 msgid "340"
-msgstr ""
+msgstr "340"
 
 msgctxt "#30090"
 msgid "342"
-msgstr ""
+msgstr "342"
 
 msgctxt "#30091"
 msgid "344"
-msgstr ""
+msgstr "344"
 
 msgctxt "#30092"
 msgid "346"
-msgstr ""
+msgstr "346"
 
 msgctxt "#30093"
 msgid "348"
-msgstr ""
+msgstr "348"
 
 msgctxt "#30094"
 msgid "350"
-msgstr ""
+msgstr "350"
 
 msgctxt "#30095"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30096"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30097"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30098"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30099"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30100"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30101"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30102"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30103"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30104"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30105"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30106"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30107"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30108"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30109"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30110"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30111"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30112"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30113"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30114"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30115"
 msgid "21"
-msgstr ""
+msgstr "21"
 
 msgctxt "#30116"
 msgid "22"
-msgstr ""
+msgstr "22"
 
 msgctxt "#30117"
 msgid "23"
-msgstr ""
+msgstr "23"
 
 msgctxt "#30118"
 msgid "24"
-msgstr ""
+msgstr "24"
 
 msgctxt "#30119"
 msgid "25"
-msgstr ""
+msgstr "25"
 
 msgctxt "#30120"
 msgid "26"
-msgstr ""
+msgstr "26"
 
 msgctxt "#30121"
 msgid "27"
-msgstr ""
+msgstr "27"
 
 msgctxt "#30122"
 msgid "28"
-msgstr ""
+msgstr "28"
 
 msgctxt "#30123"
 msgid "29"
-msgstr ""
+msgstr "29"
 
 msgctxt "#30124"
 msgid "30"
-msgstr ""
+msgstr "30"
 
 msgctxt "#30125"
 msgid "31"
-msgstr ""
+msgstr "31"
 
 msgctxt "#30126"
 msgid "32"
-msgstr ""
+msgstr "32"
 
 msgctxt "#30127"
 msgid "33"
-msgstr ""
+msgstr "33"
 
 msgctxt "#30128"
 msgid "34"
-msgstr ""
+msgstr "34"
 
 msgctxt "#30129"
 msgid "35"
-msgstr ""
+msgstr "35"
 
 msgctxt "#30130"
 msgid "36"
-msgstr ""
+msgstr "36"
 
 msgctxt "#30131"
 msgid "37"
-msgstr ""
+msgstr "37"
 
 msgctxt "#30132"
 msgid "38"
-msgstr ""
+msgstr "38"
 
 msgctxt "#30133"
 msgid "39"
-msgstr ""
+msgstr "39"
 
 msgctxt "#30134"
 msgid "40"
-msgstr ""
+msgstr "40"
 
 msgctxt "#30135"
 msgid "208"
-msgstr ""
+msgstr "208"
 
 msgctxt "#30136"
 msgid "209"
-msgstr ""
+msgstr "209"
 
 msgctxt "#30137"
 msgid "210"
-msgstr ""
+msgstr "210"
 
 msgctxt "#30138"
 msgid "211"
-msgstr ""
+msgstr "211"
 
 msgctxt "#30139"
 msgid "212"
-msgstr ""
+msgstr "212"
 
 msgctxt "#30140"
 msgid "213"
-msgstr ""
+msgstr "213"
 
 msgctxt "#30141"
 msgid "214"
-msgstr ""
+msgstr "214"
 
 msgctxt "#30142"
 msgid "215"
-msgstr ""
+msgstr "215"
 
 msgctxt "#30143"
 msgid "216"
-msgstr ""
+msgstr "216"
 
 msgctxt "#30144"
 msgid "217"
-msgstr ""
+msgstr "217"
 
 msgctxt "#30145"
 msgid "218"
-msgstr ""
+msgstr "218"
 
 msgctxt "#30146"
 msgid "219"
-msgstr ""
+msgstr "219"
 
 msgctxt "#30147"
 msgid "220"
-msgstr ""
+msgstr "220"
 
 msgctxt "#30148"
 msgid "221"
-msgstr ""
+msgstr "221"
 
 msgctxt "#30149"
 msgid "222"
-msgstr ""
+msgstr "222"
 
 msgctxt "#30150"
 msgid "223"
-msgstr ""
+msgstr "223"
 
 msgctxt "#30151"
 msgid "224"
-msgstr ""
+msgstr "224"
 
 msgctxt "#30152"
 msgid "225"
-msgstr ""
+msgstr "225"
 
 msgctxt "#30153"
 msgid "226"
-msgstr ""
+msgstr "226"
 
 msgctxt "#30154"
 msgid "227"
-msgstr ""
+msgstr "227"
 
 msgctxt "#30155"
 msgid "228"
-msgstr ""
+msgstr "228"
 
 msgctxt "#30156"
 msgid "229"
-msgstr ""
+msgstr "229"
 
 msgctxt "#30157"
 msgid "230"
-msgstr ""
+msgstr "230"
 
 msgctxt "#30158"
 msgid "231"
-msgstr ""
+msgstr "231"
 
 msgctxt "#30159"
 msgid "232"
-msgstr ""
+msgstr "232"
 
 msgctxt "#30160"
 msgid "233"
-msgstr ""
+msgstr "233"
 
 msgctxt "#30161"
 msgid "234"
-msgstr ""
+msgstr "234"
 
 msgctxt "#30162"
 msgid "235"
-msgstr ""
+msgstr "235"
 
 msgctxt "#30163"
 msgid "236"
-msgstr ""
+msgstr "236"
 
 msgctxt "#30164"
 msgid "237"
-msgstr ""
+msgstr "237"
 
 msgctxt "#30165"
 msgid "238"
-msgstr ""
+msgstr "238"
 
 msgctxt "#30166"
 msgid "239"
-msgstr ""
+msgstr "239"
 
 msgctxt "#30167"
 msgid "240"
-msgstr ""
+msgstr "240"
 
 msgctxt "#30168"
 msgid "241"
-msgstr ""
+msgstr "241"
 
 msgctxt "#30169"
 msgid "CD Speed"
@@ -687,15 +687,15 @@ msgstr "Velocità CD"
 
 msgctxt "#30170"
 msgid "ADPCM Volume %"
-msgstr "Volume ADPCM %"
+msgstr "Volume % ADPCM"
 
 msgctxt "#30171"
 msgid "CDDA Volume %"
-msgstr "Volume CDDA %"
+msgstr "Volume % CDDA"
 
 msgctxt "#30172"
 msgid "CD PSG Volume %"
-msgstr "(CD) Volume PSG %"
+msgstr "Volume % PSG del CD"
 
 #~ msgctxt "#30021"
 #~ msgid "(CD) CD Speed"
