@@ -6,7 +6,7 @@ Beetle SuperGrafx is a PC Engine emulator. It was ported from Mednafen PCE Fast 
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
