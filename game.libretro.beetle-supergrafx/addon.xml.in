@@ -27,6 +27,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">NEC - PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
 		<summary lang="cs_CZ">NEC - PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
 		<summary lang="da_DK">NEC - PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
 		<summary lang="en_GB">NEC - PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
@@ -36,6 +37,7 @@
 		<summary lang="ru_RU">NEC — PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
 		<summary lang="sv_SE">NEC - PC Engine SuperGrafx (Beetle SuperGrafx)</summary>
 		<summary lang="zh_CN">NEC - PC 引擎 SuperGrafx (Beetle SuperGrafx)</summary>
+		<description lang="ca_ES">Beetle SuperGrafx és un emulador de PC Engine. És una adaptació de Mednafen PCE Fast a libretro.</description>
 		<description lang="cs_CZ">Beetle SuperGrafx je emulátor PC Engine. Byl portován z Mednafen PCE Fast do libretro.</description>
 		<description lang="da_DK">Beetle SuperGrafx er en PC Engine-emulator. Det blev overført fra Mednafen PCE Fast til libretro.</description>
 		<description lang="de_DE">Beetle SuperGrafx ist ein PC-Engine-Emulator. Er wurde von Mednafen PCE Fast auf libretro portiert.</description>
